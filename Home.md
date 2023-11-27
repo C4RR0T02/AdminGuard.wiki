@@ -104,4 +104,4 @@ Navigate to the following site on your browser
 http://<your ip address>:<port>
 ```
 
-![AdminGuard Home Page](/images/select_tool.jpg)
+![AdminGuard Home Page](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/select_tool.jpg)

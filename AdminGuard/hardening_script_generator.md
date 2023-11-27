@@ -32,20 +32,20 @@ Users are able to customize the STIG rules and modify the file based on the regu
 
 1. Select Hardening Script Creation
 
-![AdminGuard - Select Tool](../images/select_tool.jpg)
+![AdminGuard - Select Tool](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/select_tool.jpg)
 
 
 2. Upload the STIG XML file that can be downloaded from this [link](https://public.cyber.mil/stigs/downloads/) and select the type of STIG file
 
-![STIG Script Generator - Upload STIG File](../images/upload_stig_file.png)
+![STIG Script Generator - Upload STIG File](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/upload_stig_file.png)
 
 1. Once the file has been successfully uploaded, the rules can be customised [Customization Notes](#Customization-Notes)
 
-![STIG Script Generator - Customize STIG File](../images/customize_stig_file.png)
+![STIG Script Generator - Customize STIG File](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/customize_stig_file.png)
 
-4. Once all rules have be reviewed, the Generate Script button, once clicked will redirect to the script download page
+1. Once all rules have be reviewed, the Generate Script button, once clicked will redirect to the script download page
 
-![STIG Script Generator - Download Files](../images/download_files.png)
+![STIG Script Generator - Download Files](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/download_files.png)
 
 ## Customization Notes
 
