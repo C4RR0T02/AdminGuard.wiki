@@ -126,11 +126,11 @@ Not all users may be experts in security configurations or scripting languages. 
 
 ![STIG Script Generator - Upload STIG File](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/upload_stig_file.png)
 
-1. Once the file has been successfully uploaded, the rules can be customised [Customization Notes](#Customization-Notes)
+3. Once the file has been successfully uploaded, the rules can be customised [Customization Notes](#Customization-Notes)
 
 ![STIG Script Generator - Customize STIG File](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/customize_stig_file.png)
 
-1. Once all rules have be reviewed, the Generate Script button, once clicked will redirect to the script download page
+4. Once all rules have be reviewed, the Generate Script button, once clicked will redirect to the script download page
 
 ![STIG Script Generator - Download Files](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/download_files.png)
 
