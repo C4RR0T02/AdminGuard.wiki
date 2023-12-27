@@ -2,7 +2,8 @@
 
 ## :clipboard: Table Of Content
 
-- [Description](#welcome-to-the-adminguard-strengthening-os-security-from-within-wiki)- [Features and Capabilities](#thought_balloon-what-is-adminguard)
+- [Description](#welcome-to-the-adminguard-strengthening-os-security-from-within-wiki)
+- [Features and Capabilities](#thought_balloon-what-is-adminguard)
   - [Customization of STIG rules](#clipboard-table-of-content)
   - [Generation of Files](#generation-of-files)
     - [Check Script File](#check-script-file)
