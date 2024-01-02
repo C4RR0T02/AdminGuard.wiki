@@ -132,12 +132,12 @@ This results in some of the newly edited fields not being saved completely.
 
 ## Possible Improvements
 
-[Caching of files](#caching-of-files)
-[File Scanning](#file-scanning)
-[File storage for previously generated files](#file-storage-for-previously-generated-files)
-[Modification of multiple Template files](#modification-of-multiple-template-files)
-[Integration of Template Generation with STIG File Generation](#integration-of-template-generation-with-stig-file-generation)
-[Make use of UI similar to Scratch](#make-use-of-ui-similar-to-scratch)
+1. [Caching of files](#caching-of-files)  
+2. [File Scanning](#file-scanning)  
+3. [File storage for previously generated files](#file-storage-for-previously-generated-files)  
+4. [Modification of multiple Template files](#modification-of-multiple-template-files)  
+5. [Integration of Template Generation with STIG File Generation](#integration-of-template-generation-with-stig-file-generation)  
+6. [Make use of UI similar to Scratch](#make-use-of-ui-similar-to-scratch)  
 
 ### Caching of files
 
