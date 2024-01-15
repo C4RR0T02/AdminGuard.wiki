@@ -135,7 +135,7 @@ Not all users may be experts in security configurations or scripting languages. 
 
 4. Once all rules have be reviewed, the Generate Script button, once clicked will redirect to the script download page
 
-![STIG Script Generator - Download Files](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/download_files.png)
+![STIG Script Generator - Download Files](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/download_stig_files.png)
 
 ## Customization Notes
 
@@ -232,7 +232,7 @@ Vulnerability Description:
 ```
 The longer a password is in use, the greater the opportunity for someone to gain unauthorized knowledge of the password. The built-in Administrator account is not generally used and its password may not be changed as frequently as necessary. Changing the password for the built-in Administrator account on a regular basis will limit its exposure.
 
-Windows LAPS must be used  to change the built-in Administrator account password.
+Windows LAPS must be used to change the built-in Administrator account password.
 ```
 Vulnerability Fix:
 
