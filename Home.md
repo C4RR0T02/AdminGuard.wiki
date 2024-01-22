@@ -19,6 +19,7 @@ The tool also allows users to modify the Tenable Nessus Template file based on t
     - [Installing Python](#installing-python)
     - [Installing Python Dependencies](#installing-python-dependencies)
   - [:arrow\_forward: Running the Web Application](#arrow_forward-running-the-web-application)
+- [Project Structure](#project-structure)
 
 
 # Ways to Run :runner:
@@ -106,3 +107,30 @@ http://<your ip address>:<port>
 ```
 
 ![AdminGuard Home Page](https://github.com/C4RR0T02/CSIT_AdminGuard_Website/blob/main/wiki/images/select_tool.jpg)
+
+# Project Structure
+
+```
+.  
+├── app                                 # Application Files  
+│   ├── script                          # Back-End Logic of Application  
+│   │   ├── __init.py__  
+│   │   ├── nessusaudit.py              # Audit File to Python Object Script  
+│   │   ├── powershell_commands.txt     # List of Valid Commands in PowerShell File  
+│   │   ├── stig_script_gen.py          # STIG Script Generator Script  
+│   │   └── template_gen.py             # Template Generator Script  
+│   ├── static                          # Bootstrap  
+│   ├── templates                       # Front-End Pages
+│   ├── tests                           # Automated tests and test files  
+│   ├── __init.py__         
+│   └── app.py                          # Flask application  
+├── docs                                # Documentation files  
+├── installations                       # Installation files   
+│   └── install.sh  
+├── wiki                                # Wiki Images  
+│   └── images  
+├── Dockerfile                             
+├── flake8_config.txt                   # Flake8 Config File (Rename to .flake8)  
+├── README.md  
+└── requirements.txt  
+```
